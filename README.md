@@ -55,7 +55,7 @@ npm run build
 - 🎥 One-to-One Video Meetings with advocates
 - 🤖 AI-Powered Legal Query Recommendations
 - 📚 Expanded Database of Advocates with advanced filtering
-- 🗣️ Multi-lingual Support for accessibility across India..
+- 🗣️ Multi-lingual Support for accessibility across India...
 
 --- 
 
